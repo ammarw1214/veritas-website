@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Alkhafaji;Ammar;W.;Dr.;MD
+FN:Ammar W. Alkhafaji, MD
+ORG:Veritas
+TITLE:Chief Executive Officer
+TEL;TYPE=CELL,VOICE:+1 248 497 4000
+TEL;TYPE=WORK,VOICE:+1 248 559 5555
+EMAIL;TYPE=INTERNET,WORK:ammar@veritaslimited.com
+URL:https://veritaslimited.com/
+ADR;TYPE=WORK:;;32000 Northwestern Highway;Farmington Hills;MI;48334;United States
+ADR;TYPE=WORK:;;Al-Amirat\, Al-Mansour\, Mahalla 609\, Zuqaq 3\, House 29/1;Baghdad;;;Iraq
+END:VCARD

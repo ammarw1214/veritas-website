@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Alkhafaji;Shakir;W.;;
+FN:Shakir W. Alkhafaji
+ORG:Veritas
+TITLE:Chairman
+TEL;TYPE=CELL,VOICE:+1 248 420 4300
+TEL;TYPE=WORK,VOICE:+1 248 559 5555
+EMAIL;TYPE=INTERNET,WORK:salkafaji@veritaslimited.com
+URL:https://veritaslimited.com/
+ADR;TYPE=WORK:;;32000 Northwestern Highway;Farmington Hills;MI;48334;United States
+ADR;TYPE=WORK:;;Al-Amirat\, Al-Mansour\, Mahalla 609\, Zuqaq 3\, House 29/1;Baghdad;;;Iraq
+END:VCARD
